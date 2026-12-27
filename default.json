@@ -33,8 +33,7 @@
       "automergeType": "pr",
       "platformAutomerge": true,
       "prCreation": "immediate",
-       "reviewers": [],
-      "requiredStatusChecks": null
+       "reviewers": []
     }
   ]
 }
